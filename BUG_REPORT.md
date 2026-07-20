@@ -63,3 +63,5 @@ This document outlines the six critical bugs identified in the TrackFlow Inc. Bu
 - **Observed Behavior:** Entering 0, negative values (e.g., -5), or non-numeric characters into the "No. of Steps" input field passes submission without error.
 - **Root Cause:**
   - `validate()` contains no logic or boundary checks for `stepsCount` to ensure it is a numeric value strictly greater than 0 (`stepsCount > 0`).
+
+// Done by Harshit Mohanta
